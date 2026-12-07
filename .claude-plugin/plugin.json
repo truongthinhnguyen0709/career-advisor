@@ -1,0 +1,15 @@
+{
+  "name": "career-advisor",
+  "version": "0.3.1",
+  "description": "Cố vấn nghề nghiệp dựa trên dữ liệu: Google Sheet làm nơi lưu, check-in hằng tháng, chấm hướng nghề theo 3 vòng tròn (thích / giỏi / thị trường cần), cập nhật thông tin bất cứ lúc nào (tự phân phối vào đúng tab), gác cổng học tập chống lan man và tạo CV chuẩn ATS song ngữ (PDF). Mọi câu hỏi cho người dùng hiển thị dạng form popup.",
+  "author": {
+    "name": "Career Advisor System"
+  },
+  "keywords": [
+    "career",
+    "nghề nghiệp",
+    "cv",
+    "google-sheets",
+    "3-circles"
+  ]
+}
